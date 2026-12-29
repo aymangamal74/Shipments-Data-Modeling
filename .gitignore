@@ -1,0 +1,5 @@
+# Power BI / Office temporary and lock files
+~$*
+*.tmp
+*.pbix.tmp
+.vs/
